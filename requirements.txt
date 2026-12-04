@@ -1,0 +1,12 @@
+# Match the environment used to serialize the research pipelines.
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+catboost==1.2.10
+shap==0.54.1
+joblib==1.5.3
+
+# Web interface and visual assets.
+streamlit>=1.42,<2.0
+matplotlib>=3.8,<4.0
+pillow>=10,<13

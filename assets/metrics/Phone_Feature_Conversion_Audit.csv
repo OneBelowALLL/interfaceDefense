@@ -1,0 +1,8 @@
+Feature,Valid_Converted_Values,Expected_Valid_Values,Validation_Rule
+B1_nights,466,466,All responses converted to nights/week
+B3_nights,466,466,All responses converted to nights/week
+B4_nights,466,466,All responses converted to nights/week
+B5_nights,466,466,All responses converted to nights/week
+B2_active_minutes_midpoint,466,466,All response bands converted to midpoint minutes
+B8_screen_hours_midpoint,458,458,Only 'Not sure' should be missing
+B9_bedtime_sin/cos,438,438,No consistent bedtime is represented by separate indicator

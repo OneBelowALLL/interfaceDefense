@@ -1,0 +1,20 @@
+Audit_Item,Finding,Notes
+Rows,466,Uploaded final dataset
+Columns,41,Timestamp and E4 are absent
+Timestamp present,False,Expected False
+E4 present,False,Expected False
+E3 present,True,Support preference; not used as predictor
+Exact duplicate answer rows,0,Descriptive flag only
+C2 missing/non-numeric,0,Expected zero
+C2 mean hours,6.668669527896997,Numeric target
+C2 median hours,7.0,Numeric target
+C2 minimum hours,4.0,Observed value
+C2 maximum hours,10.0,Observed value
+C2 IQR outlier candidates,23,Not automatically removed
+D straight-lining rows,2,Six primary D items
+C3-C12 straight-lining rows,3,Descriptive flag only
+Universities after whitespace normalization,39,A3 used only for group validation
+Short sleep cases (<7h),201,Project-defined threshold
+Non-short sleep cases (>=7h),265,Project-defined threshold
+D six-item Cronbach alpha,0.6995245493600611,Primary composite
+D seven-item alpha with D4 reversed,0.6061209538745549,Sensitivity / measurement check

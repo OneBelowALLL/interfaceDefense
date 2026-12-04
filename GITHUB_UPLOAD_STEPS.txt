@@ -1,0 +1,13 @@
+SLEEPLENS — GITHUB UPLOAD
+
+1. Download and extract this ZIP.
+2. Open your existing GitHub repository.
+3. Replace the old project files with ALL files and folders from the extracted ZIP.
+4. Make sure streamlit_app.py and requirements.txt are directly in the repository root.
+5. Commit and push the changes.
+6. Open Streamlit Community Cloud, select your app, and redeploy it.
+7. Keep Python 3.13 selected. Do not remove or change the pinned model dependencies, including SHAP 0.54.1.
+
+Do not upload the ZIP as a single nested file. Upload the extracted contents.
+
+8. After deployment, test one prediction in each experiment. The first individual SHAP calculation for a model may take a little longer while its explainer is initialized; it is cached for later submissions.

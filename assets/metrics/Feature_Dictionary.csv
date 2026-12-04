@@ -1,0 +1,28 @@
+Feature_or_Item,Meaning,Role
+A2,University type,Context
+A4,Age group,Context
+A5,Gender,Context
+A6,Year / level of study,Context
+A7,Living arrangement during academic term,Context
+A8,Paid work alongside study,Context
+A9,Study hours outside scheduled classes,Context
+A10,Frequency of classes beginning before 9 a.m.,Context
+E1,Academic workload pressure,Context
+E2,Caffeine after 6 p.m.,Context
+B1_nights,Phone use within 60 minutes before trying to sleep (nights/week),Phone
+B2_active_minutes_midpoint,Active phone use during final hour before sleep (minutes; interval midpoint),Phone
+B3_nights,Phone use after midnight (nights/week),Phone
+B4_nights,Continued phone use after planned sleep time (nights/week),Phone
+B5_nights,Phone checking after waking during the night (nights/week),Phone
+B6_notifications,Audible/vibrating notifications during intended sleep period,Phone
+B7_primary_use,Main reason for phone use near bedtime,Phone
+B8_screen_hours_midpoint,Daily total screen time (hours; interval midpoint),Phone
+B9_bedtime_sin/cos,Cyclic encoding of usual bedtime,Phone
+B9_no_consistent_time,No consistent bedtime indicator,Phone
+C2_numeric,Average sleep duration (hours),Target E1/E2; predictor E3
+"D1,D2,D3,D5,D6,D7",Six-item study-related exhaustion composite,Target E3
+A3,University name,Group label only; never predictor
+A1,Eligibility item (constant Yes in this file),Excluded
+"C1,C3-C12",Other sleep items,Excluded from primary predictors
+E3,Preferred university support option,Excluded from predictors
+D4,Positively worded energy item,Excluded from primary exhaustion composite

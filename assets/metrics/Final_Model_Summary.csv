@@ -1,0 +1,6 @@
+Final_Model_ID,Selected_Model,Best_CV_Score,Best_CV_Scoring_Metric,Best_Params
+E1_Phone_Only_CatBoost,CatBoostRegressor,-0.7460088360968321,Negative MAE,"{'model': CatBoostRegressor(allow_writing_files=False, iterations=220, learning_rate=0.04, loss_function='RMSE', random_seed=42, thread_count=1, verbose=False), 'model__depth': 4, 'model__l2_leaf_reg': 5}"
+E1_Combined_CV_Selected,CatBoostRegressor,-0.7429802744034775,Negative MAE,"{'model': CatBoostRegressor(allow_writing_files=False, iterations=180, learning_rate=0.04, loss_function='RMSE', random_seed=42, thread_count=1, verbose=False), 'model__depth': 6}"
+E2_Combined_RandomForest,RandomForestClassifier,0.7079836053099701,Macro F1,"{'model': RandomForestClassifier(class_weight='balanced', n_estimators=250, n_jobs=1,
+                       random_state=42), 'model__max_depth': 8, 'model__min_samples_leaf': 2}"
+E3_Combined_C2_CatBoost,CatBoostRegressor,-0.3054336535693052,Negative MAE,"{'model': CatBoostRegressor(allow_writing_files=False, iterations=220, learning_rate=0.04, loss_function='RMSE', random_seed=42, thread_count=1, verbose=False), 'model__depth': 6, 'model__l2_leaf_reg': 5}"

@@ -1,0 +1,7 @@
+Measure,Value,Interpretation
+Cronbach's alpha · six-item E3,0.6995,Primary six-item composite
+Approx. McDonald’s omega · six-item E3,0.7051,Approximate reliability estimate
+KMO overall,0.6856,Preliminary factorability check
+Bartlett's test χ²,566.67,p = 4.24 × 10⁻¹¹¹
+Bartlett's test p-value,4.24e-111,Strong evidence against an identity correlation matrix
+Seven-item alpha (D4 reverse-coded),0.6061,Sensitivity check; D4 excluded from the primary six-item composite
